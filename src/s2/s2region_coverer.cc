@@ -242,7 +242,7 @@ void S2RegionCoverer::GetCoveringInternal(const S2Region& region) {
   // (fewest children first).
 
   ABSL_DCHECK(pq_.empty());
-  ABSL_DCHECK(result_.empty());
+  result_.clear();
   region_ = &region;
   candidates_created_counter_ = 0;
 
@@ -316,6 +316,13 @@ void S2RegionCoverer::GetInteriorCovering(const S2Region& region,
   interior_covering_ = true;
   GetCoveringInternal(region);
   *interior = std::move(result_);
+}
+
+absl::Span<const S2CellId> S2RegionCoverer::GetCoveringCells(
+    const S2Region& region) {
+  interior_covering_ = false;
+  GetCoveringInternal(region);
+  return result_;
 }
 
 S2CellUnion S2RegionCoverer::GetCovering(const S2Region& region) {

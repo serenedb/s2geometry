@@ -27,6 +27,7 @@
 
 #include "absl/base/casts.h"
 #include "absl/base/macros.h"
+#include "absl/types/span.h"
 #include "s2/_fp_contract_off.h"  // IWYU pragma: keep
 #include "s2/s2cell.h"
 #include "s2/s2cell_id.h"
@@ -193,6 +194,11 @@ class S2RegionCoverer {
   void GetCovering(const S2Region& region, std::vector<S2CellId>* covering);
   void GetInteriorCovering(const S2Region& region,
                            std::vector<S2CellId>* interior);
+
+  // Like GetCovering(), but returns a view of a buffer the coverer keeps
+  // between calls, so repeated calls stop allocating once it has grown.  The
+  // view is valid until the next call on this coverer.
+  absl::Span<const S2CellId> GetCoveringCells(const S2Region& region);
 
   // Like GetCovering(), except that this method is much faster and the
   // coverings are not as tight.  All of the usual parameters are respected
