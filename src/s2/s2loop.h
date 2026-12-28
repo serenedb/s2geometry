@@ -705,4 +705,6 @@ T S2Loop::GetSurfaceIntegral(T f_tri(const S2Point&, const S2Point&,
   return S2::GetSurfaceIntegral(vertices_span(), f_tri);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LOOP_H_

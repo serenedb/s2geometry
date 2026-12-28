@@ -39,4 +39,6 @@ struct R2Edge {
   R2Point v1;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_R2_H_

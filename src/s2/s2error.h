@@ -224,4 +224,6 @@ inline std::ostream& operator<<(std::ostream& os, const S2Error& error) {
   return os << error.message();
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2ERROR_H_

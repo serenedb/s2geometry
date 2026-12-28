@@ -863,4 +863,6 @@ inline bool S2Builder::Graph::StableLessThan(
   return ai < bi;  // Stable sort.
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDER_GRAPH_H_

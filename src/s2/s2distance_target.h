@@ -179,4 +179,6 @@ class S2DistanceTarget {
   virtual int max_brute_force_index_size() const { return -1; }
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2DISTANCE_TARGET_H_

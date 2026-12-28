@@ -74,4 +74,6 @@ class EdgeIterator {
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_EDGE_ITERATOR_H_

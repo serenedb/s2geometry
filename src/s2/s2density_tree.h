@@ -593,4 +593,6 @@ int64_t S2DensityTree::FeatureCellWeightFunction<T>::WeighCell(
   return all_contained ? -sum : sum;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2DENSITY_TREE_H_

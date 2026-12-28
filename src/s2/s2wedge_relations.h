@@ -62,4 +62,6 @@ bool WedgeIntersects(const S2Point& a0, const S2Point& ab1, const S2Point& a2,
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2WEDGE_RELATIONS_H_

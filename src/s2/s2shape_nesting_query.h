@@ -185,4 +185,6 @@ class S2ShapeNestingQuery {
   Options options_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPE_NESTING_QUERY_H_

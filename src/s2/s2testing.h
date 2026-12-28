@@ -215,4 +215,6 @@ bool CheckDistanceResults(
               Distance::Delta::Zero(), "Extra")));
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2TESTING_H_

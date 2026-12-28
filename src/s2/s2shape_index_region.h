@@ -472,4 +472,6 @@ inline S2ShapeIndexRegion<IndexType> MakeS2ShapeIndexRegion(
   return S2ShapeIndexRegion(index);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPE_INDEX_REGION_H_

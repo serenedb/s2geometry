@@ -421,4 +421,6 @@ inline int UnperturbedSign(const S2Point& a, const S2Point& b,
 
 }  // namespace s2pred
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2PREDICATES_H_

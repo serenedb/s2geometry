@@ -57,4 +57,6 @@ class S2PointLoopSpan : public S2PointSpan {
   }
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POINT_SPAN_H_

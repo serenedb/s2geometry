@@ -834,4 +834,6 @@ void S2ClosestCellQueryBase<Distance>::AddRange(const RangeIterator& range) {
   }
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_CELL_QUERY_BASE_H_

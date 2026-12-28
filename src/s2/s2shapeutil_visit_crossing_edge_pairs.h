@@ -73,4 +73,6 @@ bool FindSelfIntersection(const S2ShapeIndex& index,
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_VISIT_CROSSING_EDGE_PAIRS_H_

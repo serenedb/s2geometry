@@ -117,4 +117,6 @@ inline size_t EncodedS2CellIdVector::lower_bound(S2CellId target) const {
 
 }  // namespace s2coding
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_ENCODED_S2CELL_ID_VECTOR_H_

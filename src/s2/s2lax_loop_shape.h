@@ -159,4 +159,6 @@ class S2VertexIdLaxLoopShape : public S2Shape {
   const S2Point* vertex_array_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LAX_LOOP_SHAPE_H_

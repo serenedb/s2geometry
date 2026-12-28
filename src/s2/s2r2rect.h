@@ -299,4 +299,6 @@ inline bool S2R2Rect::ApproxEquals(const S2R2Rect& other,
   return rect_.ApproxEquals(other.rect_, max_error.radians());
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2R2RECT_H_

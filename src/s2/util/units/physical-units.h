@@ -92,6 +92,8 @@
 #include <string>
 #include <type_traits>
 
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
+
 namespace util {
 
 namespace units {
@@ -317,5 +319,7 @@ std::string ToString(PhysicalUnit<Float, Base, Unit> value) {
 }  // end namespace units
 
 }  // end namespace util
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_UTIL_UNITS_PHYSICAL_UNITS_H_

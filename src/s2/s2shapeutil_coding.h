@@ -305,4 +305,6 @@ std::unique_ptr<S2Shape> HomogeneousShapeFactory<Shape>::operator[](
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_CODING_H_

@@ -80,4 +80,6 @@ class S2RegionSharder {
   const S2CellIndex* index_ = &owned_index_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2REGION_SHARDER_H_

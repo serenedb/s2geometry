@@ -175,4 +175,6 @@ Excluded ExactVoronoiSiteExclusion(const Vector3_xf& a, const Vector3_xf& b,
                                    const exactfloat::ExactFloat& r2);
 }  // namespace s2pred
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2PREDICATES_INTERNAL_H_

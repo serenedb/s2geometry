@@ -339,4 +339,6 @@ inline S2Shape::ChainPosition EncodedS2LaxPolygonShape::chain_position(int e)
   return ChainPosition(i, e - loop_starts_[i]);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LAX_POLYGON_SHAPE_H_

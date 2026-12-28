@@ -51,4 +51,6 @@ class S2Builder::Layer {
   virtual void Build(const Graph& g, S2Error* absl_nonnull error) = 0;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDER_LAYER_H_

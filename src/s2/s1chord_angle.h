@@ -460,4 +460,6 @@ inline S1ChordAngle& S1ChordAngle::operator-=(S1ChordAngle a) {
 // Outputs the chord angle as the equivalent S1Angle.
 std::ostream& operator<<(std::ostream& os, S1ChordAngle a);
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S1CHORD_ANGLE_H_

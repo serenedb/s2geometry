@@ -244,4 +244,6 @@ inline double InterpolateDouble(double x, double a, double b,
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_CLIPPING_H_

@@ -141,4 +141,6 @@ class S2PolylineSimplifier {
   std::vector<RangeToAvoid> ranges_to_avoid_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POLYLINE_SIMPLIFIER_H_

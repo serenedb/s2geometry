@@ -188,4 +188,6 @@ inline S2CellRelation S2CellIterator::LocateImpl(Iterator& iter,
   return S2CellRelation::DISJOINT;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_ITERATOR_H_

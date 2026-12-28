@@ -34,6 +34,8 @@
 #include "absl/log/absl_check.h"
 #include "absl/utility/utility.h"
 
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
+
 template <typename T>
 class Vector2;
 template <typename T>
@@ -633,5 +635,6 @@ struct tuple_element<I, Vector4<T>> {
 
 }  // namespace std
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_UTIL_MATH_VECTOR_H_

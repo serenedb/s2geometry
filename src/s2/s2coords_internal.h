@@ -131,4 +131,6 @@ inline constexpr int kFaceUVWFaces[6][3][2] = {
 }  // namespace internal
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2COORDS_INTERNAL_H_

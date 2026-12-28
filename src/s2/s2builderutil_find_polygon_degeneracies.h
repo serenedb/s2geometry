@@ -86,4 +86,6 @@ bool IsFullyDegenerate(const S2Builder::Graph& g);
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_FIND_POLYGON_DEGENERACIES_H_

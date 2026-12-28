@@ -63,4 +63,6 @@ class ReaderWriterTest {
 
 }  // namespace s2testing
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_THREAD_TESTING_H_

@@ -465,4 +465,6 @@ bool S2ClosestPointQuery<Data>::IsConservativeDistanceLessOrEqual(
   return !base_.FindClosestPoint(target, tmp_options).is_empty();
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_POINT_QUERY_H_

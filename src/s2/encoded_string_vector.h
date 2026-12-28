@@ -165,4 +165,6 @@ inline Decoder EncodedStringVector::GetDecoder(size_t i) const {
 
 }  // namespace s2coding
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_ENCODED_STRING_VECTOR_H_

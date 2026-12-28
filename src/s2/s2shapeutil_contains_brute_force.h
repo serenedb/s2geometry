@@ -40,4 +40,6 @@ bool ContainsBruteForce(const S2Shape& shape, const S2Point& point);
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_CONTAINS_BRUTE_FORCE_H_

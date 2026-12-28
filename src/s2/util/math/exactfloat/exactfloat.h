@@ -100,6 +100,7 @@
 #include <ostream>
 #include <string>
 
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
 #include "s2/util/math/exactfloat/bignum.h"
 
 namespace exactfloat {
@@ -603,5 +604,7 @@ inline ExactFloat ExactFloat::CopyWithSign(int sign) const {
 }
 
 }  // namespace exactfloat
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_UTIL_MATH_EXACTFLOAT_EXACTFLOAT_H_

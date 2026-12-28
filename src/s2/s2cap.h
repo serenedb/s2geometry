@@ -302,4 +302,6 @@ inline bool S2Cap::operator!=(const S2Cap& other) const {
   return !operator==(other);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CAP_H_

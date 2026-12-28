@@ -386,4 +386,6 @@ inline S1ChordAngle S2ClosestCellQuery::GetDistance(Target* target) {
   return FindClosestCell(target).distance();
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_CELL_QUERY_H_

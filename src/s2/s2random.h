@@ -79,4 +79,6 @@ S2CellId CellId(absl::BitGenRef bitgen);
 
 }  // namespace s2random
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2RANDOM_H_

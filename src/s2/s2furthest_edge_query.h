@@ -463,4 +463,6 @@ inline S2Shape::Edge S2FurthestEdgeQuery::GetEdge(const Result& result) const {
   return index().shape(result.shape_id())->edge(result.edge_id());
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2FURTHEST_EDGE_QUERY_H_

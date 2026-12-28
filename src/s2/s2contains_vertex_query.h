@@ -76,5 +76,6 @@ class S2ContainsVertexQuery {
   absl::flat_hash_map<S2Point, int> edge_map_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_S2CONTAINS_VERTEX_QUERY_H_

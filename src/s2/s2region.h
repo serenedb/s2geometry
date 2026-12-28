@@ -141,4 +141,6 @@ class S2Region {
   S2Region& operator=(S2Region&&) = default;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2REGION_H_

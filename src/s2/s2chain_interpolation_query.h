@@ -166,4 +166,6 @@ class S2ChainInterpolationQuery {
   int last_edge_id_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CHAIN_INTERPOLATION_QUERY_H_

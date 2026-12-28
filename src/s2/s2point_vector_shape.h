@@ -163,5 +163,6 @@ class EncodedS2PointVectorShape : public S2Shape {
   s2coding::EncodedS2PointVector points_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_S2POINT_VECTOR_SHAPE_H_

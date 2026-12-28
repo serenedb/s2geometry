@@ -150,4 +150,6 @@ bool DisjointSet<T>::Union(const T& a, const T& b) {
 
 }  // namespace internal
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_INTERNAL_S2DISJOINT_SET_H_

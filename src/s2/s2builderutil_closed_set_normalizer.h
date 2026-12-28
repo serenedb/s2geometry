@@ -226,4 +226,6 @@ ClosedSetNormalizer::graph_options() const {
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_CLOSED_SET_NORMALIZER_H_

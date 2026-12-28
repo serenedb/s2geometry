@@ -464,4 +464,6 @@ inline S2Point S2ClosestEdgeQuery::Project(const S2Point& point,
   return S2::Project(point, edge.v0, edge.v1);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_EDGE_QUERY_H_

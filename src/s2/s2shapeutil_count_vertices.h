@@ -33,4 +33,6 @@ int64_t CountVertices(const S2ShapeIndex& index);
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_COUNT_VERTICES_H_

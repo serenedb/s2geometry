@@ -300,4 +300,6 @@ class S2RegionTermIndexer {
   S2RegionCoverer coverer_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2REGION_TERM_INDEXER_H_

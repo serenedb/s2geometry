@@ -103,4 +103,6 @@ class ReversedCellEncoder {
   size_t start_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2DENSITY_TREE_INTERNAL_H_

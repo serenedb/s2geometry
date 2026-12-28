@@ -447,4 +447,6 @@ class S2Polyline final : public S2Region {
   s2internal::UniqueS2PointArray vertices_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POLYLINE_H_

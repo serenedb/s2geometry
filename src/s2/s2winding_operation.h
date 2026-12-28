@@ -229,4 +229,6 @@ class S2WindingOperation {
   WindingRule rule_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2WINDING_OPERATION_H_

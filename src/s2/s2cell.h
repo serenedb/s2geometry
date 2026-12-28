@@ -355,4 +355,6 @@ inline double S2Cell::GetSizeST() const {
   return S2CellId::GetSizeST(level());
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_H_

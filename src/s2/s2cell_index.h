@@ -652,4 +652,6 @@ inline std::ostream& operator<<(std::ostream& os,
   return os << "(" << x.cell_id << ", " << x.label << ")";
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_INDEX_H_

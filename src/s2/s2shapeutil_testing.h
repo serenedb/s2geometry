@@ -34,4 +34,6 @@ void ExpectEqual(const S2ShapeIndex& a, const S2ShapeIndex& b);
 
 }  // namespace s2testing
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_TESTING_H_

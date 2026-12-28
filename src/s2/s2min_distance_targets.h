@@ -279,4 +279,6 @@ inline S2MinDistanceEdgeTarget::S2MinDistanceEdgeTarget(const S2Point& a,
     : a_(a), b_(b) {
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2MIN_DISTANCE_TARGETS_H_

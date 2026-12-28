@@ -768,4 +768,6 @@ bool S2ClosestPointQueryBase<Distance, Data>::ProcessOrEnqueue(
   return false;  // No need to seek to next child.
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_POINT_QUERY_BASE_H_

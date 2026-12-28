@@ -92,4 +92,6 @@ class S2EdgeVectorShape : public S2Shape {
   std::vector<std::pair<S2Point, S2Point>> edges_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_VECTOR_SHAPE_H_

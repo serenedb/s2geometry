@@ -157,4 +157,7 @@ class Window {
 std::unique_ptr<S2Polyline> HalfResolution(const S2Polyline& in);
 
 }  // namespace s2polyline_alignment
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POLYLINE_ALIGNMENT_INTERNAL_H_

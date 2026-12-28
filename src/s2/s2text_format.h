@@ -429,4 +429,6 @@ std::string ToString(const S2ShapeIndex& index,
 
 }  // namespace s2textformat
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2TEXT_FORMAT_H_

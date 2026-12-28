@@ -44,4 +44,6 @@ constexpr bool derived_from_v = derived_from<Derived, Base>::value;
 
 }  // namespace s2meta
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_INTERNAL_S2META_H_

@@ -58,4 +58,6 @@ class GraphShape final : public S2Shape {
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_GRAPH_SHAPE_H_

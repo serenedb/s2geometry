@@ -671,4 +671,6 @@ inline S2Shape::ChainVertexRange S2Shape::vertices(int chain_id) const {
   return vertices(chain(chain_id));
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPE_H_

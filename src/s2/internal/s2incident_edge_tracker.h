@@ -132,4 +132,6 @@ class S2IncidentEdgeTracker {
 
 }  // namespace internal
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_INTERNAL_S2INCIDENT_EDGE_TRACKER_H_

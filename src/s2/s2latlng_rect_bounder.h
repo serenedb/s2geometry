@@ -87,4 +87,6 @@ class S2LatLngRectBounder {
   void operator=(const S2LatLngRectBounder&) = delete;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LATLNG_RECT_BOUNDER_H_

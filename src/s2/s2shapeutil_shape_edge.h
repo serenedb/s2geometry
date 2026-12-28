@@ -51,4 +51,6 @@ inline ShapeEdge::ShapeEdge(int32_t shape_id, int32_t edge_id,
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_SHAPE_EDGE_H_

@@ -765,4 +765,6 @@ std::string AbslUnparseFlag(S2CellId id);
 
 #undef IFNDEF_SWIG
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_ID_H_

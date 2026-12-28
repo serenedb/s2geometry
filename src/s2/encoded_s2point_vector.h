@@ -203,4 +203,6 @@ inline S2Point EncodedS2PointVector::operator[](int i) const {
 
 }  // namespace s2coding
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_ENCODED_S2POINT_VECTOR_H_

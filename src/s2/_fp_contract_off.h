@@ -15,19 +15,17 @@
 
 // Author: ericv@google.com (Eric Veach)
 
-#ifndef S2__FP_CONTRACT_OFF_H_
-#define S2__FP_CONTRACT_OFF_H_
-
 // Turn off the fused multiply-add optimization ("fp-contract").  With
 // fp-contract on, any expression of the form "a * b + c" has two possible
 // results, and the compiler is free to choose either of them.  Effectively
 // this makes it impossible to write deterministic functions that involve
 // floating-point math.
 //
-// S2 requires deterministic arithmetic for correctness.  We need to turn off
-// fp-contract for the entire compilation unit, because S2 has public inline
-// functions, and the optimization is controlled by the setting in effect when
-// inline functions are instantiated (not when they are defined).
+// S2 requires deterministic arithmetic for correctness, also in the inline
+// functions of its headers.  The files that include those headers keep their
+// own setting: every S2 header includes this file among its first includes
+// and ends with "s2/_fp_contract_restore.h".  So neither has an include
+// guard.  S2's own source files are compiled with -ffp-contract=off.
 //
 // Note that there is a standard C pragma to turn off FP contraction:
 //   #pragma STDC FP_CONTRACT OFF
@@ -37,18 +35,17 @@
 // https://gcc.gnu.org/bugzilla/show_bug.cgi?id=20785
 // https://gcc.gnu.org/bugzilla/show_bug.cgi?id=37845
 //
-// This file may be included with other files in any order, as long as it
-// appears before the first non-inline function definition.  It is
-// named with an underscore so that it is included first among the S2 headers.
+// It is named with an underscore so that it is included first among the S2
+// headers.
 
 #if defined(__GNUC__) && !defined(__clang__)
 // GCC defines its own pragma that operates at the function level rather than
 // the statement level.
+#pragma GCC push_options
 #pragma GCC optimize("fp-contract=off")
 #else
 // Assume all other compilers support or ignore the standard pragma.
 // Avoid gcc `-Wunknown-pragmas` warnings by not using this for gcc.
+#pragma float_control(push)
 #pragma STDC FP_CONTRACT OFF
 #endif
-
-#endif  // S2__FP_CONTRACT_OFF_H_
