@@ -447,4 +447,6 @@ int S2CellIteratorJoin<A, B>::EstimateCoveredCells(Iterator& iter,
   ABSL_UNREACHABLE();
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_ITERATOR_JOIN_H_

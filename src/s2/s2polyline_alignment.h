@@ -245,4 +245,7 @@ std::unique_ptr<S2Polyline> GetConsensusPolyline(
     absl::Span<const std::unique_ptr<S2Polyline>> polylines,
     ConsensusOptions options);
 }  // namespace s2polyline_alignment
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POLYLINE_ALIGNMENT_H_

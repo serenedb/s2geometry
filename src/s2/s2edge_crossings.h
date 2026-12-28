@@ -252,4 +252,6 @@ inline bool AngleContainsVertex(const S2Point& a, const S2Point& b,
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_CROSSINGS_H_

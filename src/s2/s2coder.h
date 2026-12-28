@@ -157,4 +157,6 @@ class S2LegacyHintCoder : public S2Coder<T> {
 
 }  // namespace s2coding
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CODER_H_

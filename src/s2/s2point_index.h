@@ -380,4 +380,6 @@ inline void S2PointIndex<Data>::Iterator::Seek(S2CellId target) {
   iter_ = map_->lower_bound(target);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POINT_INDEX_H_

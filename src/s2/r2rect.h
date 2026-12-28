@@ -257,4 +257,6 @@ H AbslHashValue(H h, const R2Rect& rect) {
   return H::combine(std::move(h), rect.x(), rect.y());
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_R2RECT_H_

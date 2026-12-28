@@ -238,4 +238,6 @@ inline const T& ValueLexicon<T, Hasher, KeyEqual>::value(uint32_t id) const {
   return values_[id];
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_VALUE_LEXICON_H_

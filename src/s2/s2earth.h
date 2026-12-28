@@ -21,6 +21,7 @@
 #ifndef S2_S2EARTH_H_
 #define S2_S2EARTH_H_
 
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
 #include "s2/s1angle.h"
 #include "s2/s1chord_angle.h"
 #include "s2/s2latlng.h"
@@ -277,5 +278,7 @@ constexpr util::units::Meters S2Earth::Radius() {
 constexpr double S2Earth::LowestAltitudeMeters() { return -10898; }
 
 constexpr double S2Earth::HighestAltitudeMeters() { return 8846; }
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_S2EARTH_H_

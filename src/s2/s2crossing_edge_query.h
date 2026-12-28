@@ -225,4 +225,6 @@ inline S2CrossingEdgeQuery::S2CrossingEdgeQuery(const S2ShapeIndex* index) {
   Init(index);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CROSSING_EDGE_QUERY_H_

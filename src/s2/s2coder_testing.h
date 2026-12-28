@@ -53,4 +53,6 @@ T RoundTrip(const S2Coder<T>& coder, const T& shape, S2Error& error) {
 
 }  // namespace s2coding
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CODER_TESTING_H_

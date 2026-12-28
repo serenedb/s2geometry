@@ -224,4 +224,6 @@ inline void LaxPolygonLayer::Options::set_degenerate_boundaries(
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_LAX_POLYGON_LAYER_H_

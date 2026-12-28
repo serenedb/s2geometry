@@ -128,4 +128,6 @@ class S2Point_ValueRep {
 }  // namespace internal
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_CROSSINGS_INTERNAL_H_

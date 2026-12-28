@@ -65,4 +65,6 @@ void BuildPolygonBoundaries(absl::Span<const std::vector<S2Shape*>> components,
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_BUILD_POLYGON_BOUNDARIES_H_

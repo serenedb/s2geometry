@@ -75,4 +75,6 @@ void S2EncodePointsCompressed(absl::Span<const S2XYZFaceSiTi> points,
 bool S2DecodePointsCompressed(Decoder* decoder, int level,
                               absl::Span<S2Point> points);
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POINT_COMPRESSION_H_

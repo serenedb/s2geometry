@@ -97,4 +97,6 @@ class S2RegionUnion final : public S2Region {
   std::vector<std::unique_ptr<S2Region>> regions_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2REGION_UNION_H_

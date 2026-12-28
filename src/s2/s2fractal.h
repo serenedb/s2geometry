@@ -129,4 +129,6 @@ class S2Fractal {
   void operator=(const S2Fractal&) = delete;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2FRACTAL_H_

@@ -51,4 +51,6 @@ class S2WrappedShape : public S2Shape {
   const S2Shape& shape_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2WRAPPED_SHAPE_H_

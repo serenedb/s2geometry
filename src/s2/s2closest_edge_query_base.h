@@ -1103,4 +1103,6 @@ void S2ClosestEdgeQueryBase<Distance>::ProcessOrEnqueue(
   queue_.push(QueueEntry(distance, id, index_cell));
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_EDGE_QUERY_BASE_H_

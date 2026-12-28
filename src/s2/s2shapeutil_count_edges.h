@@ -57,4 +57,6 @@ int CountEdgesUpTo(const S2ShapeIndexType& index, int max_edges) {
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_COUNT_EDGES_H_

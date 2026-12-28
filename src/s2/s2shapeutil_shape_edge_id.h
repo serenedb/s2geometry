@@ -89,4 +89,6 @@ inline std::ostream& operator<<(std::ostream& os, ShapeEdgeId id) {
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_SHAPE_EDGE_ID_H_

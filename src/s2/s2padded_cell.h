@@ -107,4 +107,6 @@ inline void S2PaddedCell::GetChildIJ(int pos, int* i, int* j) const {
   *j = ij & 1;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2PADDED_CELL_H_

@@ -122,4 +122,6 @@ inline S2Point RefDir(const S2Point& a) {
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POINTUTIL_H_

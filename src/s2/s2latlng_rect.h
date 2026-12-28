@@ -444,4 +444,6 @@ inline bool S2LatLngRect::operator!=(const S2LatLngRect& other) const {
 
 std::ostream& operator<<(std::ostream& os, const S2LatLngRect& r);
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LATLNG_RECT_H_

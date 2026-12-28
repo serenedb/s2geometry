@@ -24,6 +24,8 @@
 #include <cstdint>
 #include <type_traits>
 
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
+
 // Returns the sign of x:
 //   -1 if x < 0,
 //   +1 if x > 0,
@@ -194,5 +196,7 @@ inline int64_t MathUtil::Round<int64_t, float>(float x) {
 }
 
 #endif
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_UTIL_MATH_MATHUTIL_H_

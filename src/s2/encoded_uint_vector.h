@@ -316,4 +316,6 @@ void EncodedUintVector<T>::Encode(Encoder* encoder) const {
 
 }  // namespace s2coding
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_ENCODED_UINT_VECTOR_H_

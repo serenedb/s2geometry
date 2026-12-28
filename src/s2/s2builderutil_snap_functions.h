@@ -239,4 +239,6 @@ class IntLatLngSnapFunction : public S2Builder::SnapFunction {
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_SNAP_FUNCTIONS_H_

@@ -219,4 +219,6 @@ class S2HausdorffDistanceQuery {
 
 inline S2HausdorffDistanceQuery::Options::Options() = default;
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2HAUSDORFF_DISTANCE_QUERY_H_

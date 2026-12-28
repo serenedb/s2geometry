@@ -682,4 +682,6 @@ class S2LatLngMatcher {
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_GMOCK_MATCHERS_H_

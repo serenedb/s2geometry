@@ -108,4 +108,6 @@ class S2ConvexHullQuery {
   void operator=(const S2ConvexHullQuery&) = delete;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CONVEX_HULL_QUERY_H_

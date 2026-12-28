@@ -294,4 +294,6 @@ inline S2Point GetPointOnRay(const S2Point& origin, const S2Point& dir,
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_DISTANCES_H_

@@ -282,4 +282,6 @@ H AbslHashValue(H h, const S1Interval& interval) {
   return H::combine(std::move(h), interval.lo(), interval.hi());
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S1INTERVAL_H_

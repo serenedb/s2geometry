@@ -294,4 +294,6 @@ inline void S2PolylineVectorLayer::Options::set_s2debug_override(
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_S2POLYLINE_VECTOR_LAYER_H_

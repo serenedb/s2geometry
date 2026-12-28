@@ -123,4 +123,6 @@ inline void S2PointVectorLayer::Options::set_duplicate_edges(
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_S2POINT_VECTOR_LAYER_H_

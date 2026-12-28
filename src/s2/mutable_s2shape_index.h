@@ -773,4 +773,6 @@ inline void MutableS2ShapeIndex::MaybeApplyUpdates() const {
   }
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_MUTABLE_S2SHAPE_INDEX_H_

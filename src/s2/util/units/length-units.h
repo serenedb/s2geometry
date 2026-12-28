@@ -25,6 +25,7 @@
 #ifndef S2_UTIL_UNITS_LENGTH_UNITS_H_
 #define S2_UTIL_UNITS_LENGTH_UNITS_H_
 
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
 #include "s2/util/units/physical-units.h"
 
 namespace util {
@@ -131,5 +132,7 @@ inline ValueType GetYards(const PhysicalUnit<ValueType, LengthBase, Unit> u) {
 }  // end namespace units
 
 }  // end namespace util
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_UTIL_UNITS_LENGTH_UNITS_H_

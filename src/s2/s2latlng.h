@@ -276,4 +276,6 @@ inline S2LatLng operator*(const S2LatLng& a, double m) {
 
 std::ostream& operator<<(std::ostream& os, const S2LatLng& ll);
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LATLNG_H_

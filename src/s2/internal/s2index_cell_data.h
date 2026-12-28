@@ -269,4 +269,6 @@ class S2IndexCellData {
 
 }  // namespace internal
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_INTERNAL_S2INDEX_CELL_DATA_H_

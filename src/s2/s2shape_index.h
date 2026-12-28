@@ -635,4 +635,6 @@ inline S2ShapeIndex::Iterator& S2ShapeIndex::Iterator::operator=(
   return *this;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPE_INDEX_H_

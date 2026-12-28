@@ -36,6 +36,7 @@
 #include <ostream>
 
 #include "absl/log/absl_check.h"
+#include "s2/_fp_contract_off.h"  // IWYU pragma: keep
 #include "s2/util/math/mathutil.h"
 #include "s2/util/math/vector.h"
 
@@ -573,5 +574,6 @@ typedef Matrix3x3<int> Matrix3x3_i;
 typedef Matrix3x3<float> Matrix3x3_f;
 typedef Matrix3x3<double> Matrix3x3_d;
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
 
 #endif  // S2_UTIL_MATH_MATRIX3X3_H_

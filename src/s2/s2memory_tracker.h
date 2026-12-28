@@ -411,4 +411,6 @@ int64_t S2MemoryTracker::Client::GetBtreeMinBytesPerEntry() {
   return 1.12 * sizeof(typename T::value_type);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2MEMORY_TRACKER_H_

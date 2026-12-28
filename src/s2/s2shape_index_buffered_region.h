@@ -145,4 +145,6 @@ inline S1ChordAngle S2ShapeIndexBufferedRegion::radius() const {
   return radius_;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPE_INDEX_BUFFERED_REGION_H_

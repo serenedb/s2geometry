@@ -76,4 +76,6 @@ double SignedArea(const S2Point& a, const S2Point& b, const S2Point& c);
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2MEASURES_H_

@@ -510,4 +510,6 @@ inline S2CellRelation S2CellUnion::Iterator::Locate(S2CellId target) {
   return LocateImpl(*this, target);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_UNION_H_

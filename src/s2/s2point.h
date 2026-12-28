@@ -173,4 +173,6 @@ class S2Point : public Vector3_d {
 // requires that positive and negative zero hash to the same value.)
 using S2PointHash = absl::Hash<S2Point>;
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POINT_H_

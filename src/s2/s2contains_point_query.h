@@ -388,4 +388,6 @@ bool S2ContainsPointQuery<IndexType>::ShapeContains(
   return inside;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CONTAINS_POINT_QUERY_H_

@@ -386,4 +386,6 @@ inline int EncodedS2ShapeIndex::max_cell_cache_size() const {
   return cell_ids_.size() >> 11;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_ENCODED_S2SHAPE_INDEX_H_

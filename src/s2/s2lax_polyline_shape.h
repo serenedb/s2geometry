@@ -147,4 +147,6 @@ class EncodedS2LaxPolylineShape : public S2Shape {
   s2coding::EncodedS2PointVector vertices_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2LAX_POLYLINE_SHAPE_H_

@@ -304,4 +304,6 @@ SequenceLexicon<T, Hasher, KeyEqual>::sequence(uint32_t id) const {
                   values_.begin() + begins_[id + 1]);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_SEQUENCE_LEXICON_H_

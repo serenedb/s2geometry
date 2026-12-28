@@ -200,4 +200,6 @@ int32_t IdSetLexicon::Add(const Container& container) {
   return Add(std::begin(container), std::end(container));
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_ID_SET_LEXICON_H_

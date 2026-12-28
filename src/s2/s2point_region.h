@@ -85,4 +85,6 @@ inline S2PointRegion::S2PointRegion(const S2Point& point) : point_(point) {
   ABSL_DCHECK(S2::IsUnitLength(point));
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POINT_REGION_H_

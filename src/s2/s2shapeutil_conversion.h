@@ -48,4 +48,6 @@ std::unique_ptr<S2Polygon> ShapeToS2Polygon(const S2Shape& poly);
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_CONVERSION_H_

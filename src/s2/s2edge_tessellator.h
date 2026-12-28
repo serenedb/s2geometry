@@ -103,4 +103,6 @@ class S2EdgeTessellator {
   S1ChordAngle scaled_tolerance_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_TESSELLATOR_H_

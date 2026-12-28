@@ -152,4 +152,6 @@ inline void LaxPolylineLayer::Options::set_edge_type(
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_LAX_POLYLINE_LAYER_H_

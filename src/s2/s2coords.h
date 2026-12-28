@@ -491,4 +491,6 @@ inline int GetUVWFace(int face, int axis, int direction) {
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2COORDS_H_

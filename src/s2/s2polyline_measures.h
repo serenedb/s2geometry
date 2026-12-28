@@ -51,4 +51,6 @@ S2Point GetCentroid(S2PointSpan polyline);
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POLYLINE_MEASURES_H_

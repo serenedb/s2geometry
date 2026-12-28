@@ -114,6 +114,7 @@ cc_library(
     ],
     hdrs = [
         ":s2/_fp_contract_off.h",
+        ":s2/_fp_contract_restore.h",
         ":s2/encoded_s2cell_id_vector.h",
         ":s2/encoded_s2point_vector.h",
         ":s2/encoded_s2shape_index.h",

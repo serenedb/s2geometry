@@ -68,4 +68,6 @@ enum class S2Debug : uint8_t {
   DISABLE  // No validity checks even when --s2debug is true
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2DEBUG_H_

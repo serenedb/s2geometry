@@ -248,4 +248,6 @@ inline S2MaxDistanceCellTarget::S2MaxDistanceCellTarget(const S2Cell& cell)
     : cell_(cell) {
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2MAX_DISTANCE_TARGETS_H_

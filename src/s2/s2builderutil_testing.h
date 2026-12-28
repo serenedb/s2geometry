@@ -139,4 +139,6 @@ class IndexMatchingLayer : public S2Builder::Layer {
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_TESTING_H_

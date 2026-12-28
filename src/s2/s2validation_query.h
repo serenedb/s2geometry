@@ -1337,4 +1337,6 @@ bool S2LegacyValidQuery<IndexType>::CheckEdge(const S2Shape& shape,
   return true;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2VALIDATION_QUERY_H_

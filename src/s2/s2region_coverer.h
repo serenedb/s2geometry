@@ -355,4 +355,6 @@ class S2RegionCoverer {
   int candidates_created_counter_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2REGION_COVERER_H_

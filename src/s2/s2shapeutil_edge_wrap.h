@@ -47,4 +47,6 @@ int PrevEdgeWrap(const S2Shape& shape, int edge_id);
 
 }  // namespace s2shapeutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2SHAPEUTIL_EDGE_WRAP_H_

@@ -580,4 +580,6 @@ inline bool S2BooleanOperation::SourceId::operator<(SourceId other) const {
   return edge_id_ < other.edge_id_;
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BOOLEAN_OPERATION_H_

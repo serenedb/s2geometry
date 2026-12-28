@@ -126,6 +126,9 @@ else()
     # https://github.com/google/s2geometry/issues/411#issuecomment-2726949607
     # This can be removed when clang19 is the minimum supported version.
     add_compile_options(-fsized-deallocation)
+    # The headers turn fp-contract off only for themselves, see
+    # s2/_fp_contract_off.h.
+    add_compile_options(-ffp-contract=off)
 endif()
 
 # If OpenSSL is installed in a non-standard location, configure with
@@ -537,6 +540,7 @@ if(S2_ENABLE_INSTALL)
   # We don't need to install all headers, only those
   # transitively included by s2 headers we are exporting.
   install(FILES src/s2/_fp_contract_off.h
+                src/s2/_fp_contract_restore.h
                 src/s2/encoded_s2cell_id_vector.h
                 src/s2/encoded_s2point_vector.h
                 src/s2/encoded_s2shape_index.h

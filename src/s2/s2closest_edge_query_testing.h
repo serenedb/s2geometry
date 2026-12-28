@@ -312,4 +312,7 @@ class S2ClosestEdgeQueryBenchmarkHarness {
   absl::BitGenRef bitgen_;
 };
 }  // namespace s2testing
+
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CLOSEST_EDGE_QUERY_TESTING_H_

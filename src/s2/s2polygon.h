@@ -950,4 +950,6 @@ inline S2Shape::ChainPosition S2Polygon::Shape::chain_position(int e) const {
   return ChainPosition(i, e);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2POLYGON_H_

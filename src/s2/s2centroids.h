@@ -85,4 +85,6 @@ S2Point TrueCentroid(const S2Point& a, const S2Point& b);
 
 }  // namespace S2
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CENTROIDS_H_

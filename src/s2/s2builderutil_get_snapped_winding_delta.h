@@ -166,4 +166,6 @@ S2Builder::Graph::VertexId FindFirstVertexId(
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_GET_SNAPPED_WINDING_DELTA_H_

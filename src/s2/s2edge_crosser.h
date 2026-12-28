@@ -407,4 +407,6 @@ inline int S2EdgeCrosserBase<PointRep>::SignedEdgeOrVertexCrossing(ArgType d) {
   return S2::SignedVertexCrossing(*a_, *b_, *c, *PointRep(d));
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2EDGE_CROSSER_H_

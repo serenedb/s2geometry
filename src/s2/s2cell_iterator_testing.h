@@ -119,4 +119,6 @@ MockS2CellIterator<T> MakeMockS2CellIterator(
   return MockS2CellIterator<T>(map);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2CELL_ITERATOR_TESTING_H_

@@ -358,4 +358,6 @@ class S2BufferOperation {
   S2MemoryTracker::Client tracker_;
 };
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUFFER_OPERATION_H_

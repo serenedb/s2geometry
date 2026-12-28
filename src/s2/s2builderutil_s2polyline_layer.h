@@ -172,4 +172,6 @@ inline void S2PolylineLayer::Options::set_validate(bool validate) {
 
 }  // namespace s2builderutil
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDERUTIL_S2POLYLINE_LAYER_H_

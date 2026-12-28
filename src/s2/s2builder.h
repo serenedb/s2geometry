@@ -1322,4 +1322,6 @@ inline S2Shape::Edge S2Builder::input_edge(int input_edge_id) const {
                        input_vertices_[edge.second]);
 }
 
+#include "s2/_fp_contract_restore.h"  // IWYU pragma: keep
+
 #endif  // S2_S2BUILDER_H_
