@@ -17,15 +17,11 @@
 
 #include "s2/s2contains_vertex_query.h"
 
-#include <cstdlib>
 #include <utility>
 
-#include "absl/log/absl_check.h"
 #include "s2/s2point.h"
 #include "s2/s2pointutil.h"
 #include "s2/s2predicates.h"
-
-using std::abs;
 
 int S2ContainsVertexQuery::ContainsSign() {
   // Find the unmatched edge that is immediately clockwise from S2::RefDir(P)
@@ -39,11 +35,12 @@ int S2ContainsVertexQuery::ContainsSign() {
   S2Point reference_dir = S2::RefDir(target_);
   std::pair<S2Point, int> best(reference_dir, 0);
   for (const auto& e : edge_map_) {
-    ABSL_DCHECK_LE(abs(e.second), 1);
-    if (e.second == 0) continue;  // This is a "matched" edge.
+    // These edges are "matched", or repeated an even number of times, which
+    // changes nothing by the even-odd rule.
+    if (e.second % 2 == 0) continue;
     if (s2pred::OrderedCCW(reference_dir, best.first, e.first, target_)) {
       best = e;
     }
   }
-  return best.second;
+  return best.second > 0 ? 1 : best.second < 0 ? -1 : 0;
 }

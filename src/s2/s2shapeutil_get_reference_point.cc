@@ -77,8 +77,8 @@ S2Shape::ReferencePoint GetReferencePoint(const S2Shape& shape) {
   }
   // That didn't work, so now we do some extra work to find an unbalanced
   // vertex (if any).  Essentially we gather a list of edges and a list of
-  // reversed edges, and then sort them.  The first edge that appears in one
-  // list but not the other is guaranteed to be unmatched.
+  // reversed edges, and then sort them.  The first edge that appears in both
+  // of them together an odd number of times is guaranteed to be unmatched.
   int n = shape.num_edges();
   vector<S2Shape::Edge> edges(n), rev_edges(n);
   for (int i = 0; i < n; ++i) {
@@ -88,13 +88,15 @@ S2Shape::ReferencePoint GetReferencePoint(const S2Shape& shape) {
   }
   std::sort(edges.begin(), edges.end());
   std::sort(rev_edges.begin(), rev_edges.end());
-  for (int i = 0; i < n; ++i) {
-    if (edges[i] < rev_edges[i]) {  // edges[i] is unmatched
-      ABSL_CHECK(GetReferencePointAtVertex(shape, edges[i].v0, &result));
-      return result;
-    }
-    if (rev_edges[i] < edges[i]) {  // rev_edges[i] is unmatched
-      ABSL_CHECK(GetReferencePointAtVertex(shape, rev_edges[i].v0, &result));
+  for (int i = 0, j = 0; i < n || j < n;) {
+    const auto& edge = j == n || (i < n && !(rev_edges[j] < edges[i]))
+                           ? edges[i]
+                           : rev_edges[j];
+    int count = 0;
+    for (; i < n && edges[i] == edge; ++i) ++count;
+    for (; j < n && rev_edges[j] == edge; ++j) ++count;
+    if (count % 2 != 0) {  // An edge repeated an even number of times cancels.
+      ABSL_CHECK(GetReferencePointAtVertex(shape, edge.v0, &result));
       return result;
     }
   }
